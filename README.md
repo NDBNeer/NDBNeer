@@ -16,13 +16,13 @@ I'm a Software Developer with experience in mobile application development, back
 - Cloud Computing
 - Mobile and Backend Development
 
-### 📫 Connect with Me
+<!-- ### 📫 Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/namratabarot/)
 - [Portfolio](https://ndbneer.github.io/NamrataBarot/)
 
 📍 Toronto, Canada
 
-<!-- ![Coder](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmFqNTBobDJnd3dzcnUwZGIxdzgxZG9wYTZ1czRxNnpwY3p4OTFmNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ekjmhJUGHJm7FC4Juo/giphy.gif) -->
+![Coder](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmFqNTBobDJnd3dzcnUwZGIxdzgxZG9wYTZ1czRxNnpwY3p4OTFmNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ekjmhJUGHJm7FC4Juo/giphy.gif) -->
 <!--
 **NDBNeer/NDBNeer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
